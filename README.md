@@ -11,7 +11,7 @@ A mod for Bitwig Studio, loaded with [Patchbay](https://github.com/shaboogen-dev
 
 ## Status
 
-0.1.0-dev.1, built against Bitwig 6.1.7 (Windows, x64). It passes Patchbay's offline check but has **not been tried in Bitwig yet**. Touchpads are untested.
+0.1.0-dev.1, built against Bitwig 6.1.7 (Windows, x64). Tried in Bitwig with simulated wheel events: growing, shrinking, the smallest height, group tracks, and over the track list and the timeline. A real mouse and touchpads are untested.
 
 ## Install
 
@@ -19,7 +19,7 @@ In Patchbay, open **Mods > Add Mod...**, pick the ZIP, tick the mod and restart 
 
 ## Related mods
 
-[eynsai's mods](https://github.com/eynsai/bitwig-mods) do related things: Scroll Actions sets what the wheel does with each key combination, and Better Zoom sizes all tracks together with the wheel. This mod sizes one track. Used with Scroll Actions, which mod gets Shift + wheel is untested.
+[eynsai's mods](https://github.com/eynsai/bitwig-mods) do related things: Scroll Actions sets what the wheel does with each key combination, and Better Zoom sizes all tracks together with the wheel. [joncarr's Scroll Track Height](https://github.com/joncarr/bitwig-mods) also uses Shift + wheel, for the selected tracks; use one or the other. This mod sizes the one track under the pointer. Used with Scroll Actions, which mod gets Shift + wheel is untested.
 
 ## Build
 
