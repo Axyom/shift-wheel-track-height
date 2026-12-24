@@ -11,11 +11,11 @@ A mod for Bitwig Studio, loaded with [Patchbay](https://github.com/shaboogen-dev
 
 ## Status
 
-0.1.0-dev.1, built against Bitwig 6.1.7 (Windows, x64). Tried in Bitwig with simulated wheel events: growing, shrinking, the smallest height, group tracks, and over the track list and the timeline. A real mouse and touchpads are untested.
+0.1.0-dev.1, built against Bitwig 6.1.7 (Windows, x64). Works in Bitwig with a real wheel. Growing, shrinking, the smallest height and group tracks were also checked with simulated wheel events. Touchpads and automation lanes are untested.
 
 ## Install
 
-In Patchbay, open **Mods > Add Mod...**, pick the ZIP, tick the mod and restart Bitwig from Patchbay. No other mods are needed.
+Download the ZIP from the [latest release](https://github.com/Axyom/shift-wheel-track-height/releases/latest). In Patchbay, open **Mods > Add Mod...**, pick the ZIP, tick the mod and restart Bitwig from Patchbay. No other mods are needed.
 
 ## Related mods
 
